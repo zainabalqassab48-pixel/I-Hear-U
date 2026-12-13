@@ -46,7 +46,7 @@ Sometimes you just need someone to say *I hear you*. This app gives a quiet plac
 | App | React Native, Expo (SDK 58), Expo Router, TypeScript |
 | Chat backend | Supabase Edge Function (free plan) calling the Claude API |
 | Fonts | Amiri Quran, Amiri, El Messiri, Cormorant Garamond |
-| Design | My own pastel paintings as backgrounds and app icon |
+| Design |pastel paintings from pinterest as backgrounds and app icon |
 
 Planned and designed by me, built with the help of AI (Claude) for the code.
 
